@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projets BUT 1">
+    <title>BUT 1 | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="nav-logo">Portfolio</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="projet.html" class="active">Projets</a></li>
+                <li><a href="compétences.html">Compétences</a></li>
+            </ul>
+            <div class="nav-toggle"><span></span><span></span><span></span></div>
+        </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main style="padding-top: 90px;">
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h1>BUT 1 — Première Année</h1>
+                    <p>Projets et SAÉs réalisés en première année de BUT R&T</p>
+                </div>
+
+                <!-- SAÉs ET PROJETS -->
+                <div id="saes" class="competence-group">
+                    <div class="competence-header">
+                        <div class="competence-title">
+                            <h3>SAÉs et Projets</h3>
+                            <p>Situations d'Apprentissage et d'Évaluation réalisées en BUT 1</p>
+                        </div>
+                    </div>
+                    <div class="projects-grid">
+                        <div id="sae101" class="project-card project-card-expanded sae-accordion">
+                            <div class="project-card-content">
+                                <div class="project-card-header">
+                                    <h4 class="project-card-title">Sensibilisation à l'hygiène informatique et à la
+                                        cybersécurité</h4>
+                                    <span class="project-card-code">SAÉ 1.01</span>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Qu'est-ce que l'hygiène informatique ?</h5>
+                                    <p>L'hygiène informatique est un ensemble de pratiques et de mesures visant à protéger les systèmes informatiques, les réseaux, les données et les utilisateurs contre les menaces et les attaques malveillantes. Cela comprend la mise en œuvre de bonnes pratiques telles que la gestion des mots de passe robuste, la mise à jour régulière des logiciels, l'utilisation de logiciels antivirus et pare-feu, la sensibilisation à la sécurité pour les utilisateurs, la sauvegarde régulière des données importantes, et bien d'autres mesures visant à réduire les risques de piratage, de vol de données. En résumé, l'hygiène informatique consiste à maintenir un environnement informatique propre et sécurisé.</p>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Que faut-il retenir ?</h5>
+                                    <p>On apprend les différentes formes que peuvent prendre les attaques informatiques, telles que les chevaux de Troie, les logiciels espions, les keyloggers, les rançongiciels, les rootkits et les botnets.</p>
+                                    <p>Comprendre les différentes menaces et adopter des mesures de sécurité appropriées peut aider à réduire les risques liés à la sécurité informatique et à protéger nos informations personnelles et professionnelles.</p>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Mon travail</h5>
+                                    <p>Dans notre classe, nous avons été divisés en plusieurs groupes de projet, composés de 2 à 3 étudiants chacun. Personnellement, j'étais avec Tom BICHAIN et Simon JANEL dans un groupe de 3 élèves.</p>
+                                    <p>Nous avions un exposé à faire sur des sujets prédéfinis par le professeur. Dans mon cas, le sujet était les cryptomonnaies, avec pour objectif d'expliquer les principes et les risques associés. Après cet exposé, nous avions pour consigne de produire une vidéo de 3 minutes sur le même sujet que l'exposé, ainsi qu'un questionnaire à choix multiples (QCM) basé sur notre vidéo.</p>
+                                    <div class="video-container">
+                                        <video controls>
+                                            <source src="fichiers/video-sae101.mp4" type="video/mp4">
+                                            Votre navigateur ne supporte pas la lecture de vidéos MP4.
+                                        </video>
+                                    </div>
+                                    <div class="pdf-container">
+                                        <h6>Présentation</h6>
+                                        <iframe src="fichiers/document-sae101.pdf" class="pdf-viewer" title="Document PDF"></iframe>
+                                    </div>
+                                </div>
+
+                                <div class="project-section competences-collapsible">
+                                    <div class="competences-header"
+                                        onclick="this.parentElement.classList.toggle('open')">
+                                        <h5>Compétences validées</h5>
+                                        <div class="competences-badges">
+                                            <span class="competence-badge">AC11.02</span>
+                                            <span class="competence-badge">AC11.04</span>
+                                            <span class="competence-badge">AC11.05</span>
+                                        </div>
+                                        <span class="competences-toggle">▼</span>
+                                    </div>
+                                    <div class="competences-content">
+                                        <div class="competences-list">
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC11.02</span>
+                                                <p>Durant nos recherches, nous nous sommes informés sur la cybersécurité
+                                                    et avons donc vu des choses aussi par rapport à l'internet et la
+                                                    communication pour <em>Comprendre l'architecture et les fondements
+                                                        des systèmes numériques, les principes du codage de
+                                                        l'information, des communications et de l'Internet</em>.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC11.04</span>
+                                                <p>Nous avons assisté aux présentations des autres élèves dont certains
+                                                    parlaient de failles de sécurités ou de types d'attaques, ce qui
+                                                    contribue à <em>Maîtriser les rôles et les principes fondamentaux
+                                                        des systèmes d'exploitation afin d'interagir avec ceux-ci pour
+                                                        la configuration et l'administration des réseaux et services
+                                                        fournis</em>.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC11.05</span>
+                                                <p>L'<em>Identifier les dysfonctionnements du réseau local et savoir les
+                                                        signaler</em> a été légèrement impacté dans certaines
+                                                    présentations mais ce n'est pas dans ce projet qu'il est le plus
+                                                    validé.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SAÉ 1.02 -->
+                        <div id="sae102" class="project-card project-card-expanded sae-accordion">
+                            <div class="project-card-content">
+                                <div class="project-card-header">
+                                    <h4 class="project-card-title">S'initier aux réseaux informatiques</h4>
+                                    <span class="project-card-code">SAÉ 1.02</span>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Le but</h5>
+                                    <p>Au cours de cette SAE, notre tâche consistait à agir en tant que technicien en réseaux et télécommunications au sein d'une entreprise, ouvrant de nombreuses succursales. Chaque nouvelle implantation suivait la même structure de réseau local. Nous devions préparer et configurer les équipements réseau tels que les commutateurs, les routeurs et les PC, ainsi que les services réseau de base tels que le serveur DHCP et le serveur web. Ensuite, nous devions tester et démontrer que les opérations spécifiées dans le cahier des charges étaient opérationnelles et conformes. En d'autres termes, notre travail consistait à nous assurer que les équipements et les services réseau que nous avions déployés fonctionnaient correctement et remplissaient les fonctions requises dans le cahier des charges.</p>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Les outils</h5>
+                                    <p>Pendant cette SAE, nous avions une totale autonomie et devions respecter le cahier des charges comme guide pour notre travail. Ce projet était individuel et réalisé sous <strong>EVE-NG</strong>, une machine virtuelle permettant de simuler un vrai réseau local, ce qui le distingue de Packet Tracer, qui se contente de simulations. Nous avions plusieurs tâches à accomplir, notamment la configuration du réseau, comme la mise en place d'un service DHCP, la configuration des VLANs, l'attribution des ports à un VLAN spécifique, ainsi que la configuration des adresses IPv4.</p>
+                                    <p>Dans le cadre de cette SAE, nous avons utilisé EVE-NG pour configurer un réseau composé de <strong>4 VLANs</strong>. Le projet a nécessité une phase préalable de choix de matériel (switchs et routeurs) basée sur les performances techniques.</p>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Ce que nous avons fait</h5>
+                                    <p>L'infrastructure a été optimisée grâce à un adressage précis (masques <code>/27</code>, <code>/28</code> et <code>/29</code>) et l'intégration d'un serveur Linux gérant le service DHCP. Bien que l'outil ait été complexe à appréhender au départ, cette expérience s'est avérée gratifiante et instructive.</p>
+                                    <div class="project-image">
+                                        <img src="images/sae102-eveng.png" alt="Topologie réseau EVE-NG - 4 VLANs" class="zoomable-image">
+                                    </div>
+                                    <div class="project-resources">
+                                        <a href="fichiers/Config%20S1%20et%20S2%20SADEK%20Rayane.txt" class="resource-link" download>📄 Config S1 et S2 SADEK Rayane.txt</a>
+                                        <a href="fichiers/Config%20R1%20SADEK%20Rayane.txt" class="resource-link" download>📄 Config R1 SADEK Rayane.txt</a>
+                                    </div>
+                                </div>
+
+                                <div class="project-section competences-collapsible">
+                                    <div class="competences-header"
+                                        onclick="this.parentElement.classList.toggle('open')">
+                                        <h5>Compétences validées</h5>
+                                        <div class="competences-badges">
+                                            <span class="competence-badge">AC11.01</span>
+                                            <span class="competence-badge">AC11.02</span>
+                                            <span class="competence-badge">AC11.03</span>
+                                            <span class="competence-badge">AC11.04</span>
+                                            <span class="competence-badge">AC11.05</span>
+                                            <span class="competence-badge">AC11.06</span>
+                                        </div>
+                                        <span class="competences-toggle">▼</span>
+                                    </div>
+                                    <div class="competences-content">
+                                        <div class="competences-list">
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC11.01</span>
+                                                <p>Nous avons abordé l'AC en analysant les caractéristiques des
+                                                    différents équipements (switch et routeurs) à utiliser dans la
+                                                    simulation.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC11.02</span>
+                                                <p>C'est avec le découpage du réseau et la configuration des différents
+                                                    masques et le DHCP que l'on valide cet AC sur l'architecture et le
+                                                    codage de l'information.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC11.03</span>
+                                                <p>Validé en configurant le serveur DHCP, les VLANs et les sous-réseaux
+                                                    de la simulation.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC11.04</span>
+                                                <p>La configuration du serveur Linux et la mise en place des interfaces
+                                                    réseau et des IPs valide cet AC, ainsi que la prise en main
+                                                    d'EVE-NG.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC11.05</span>
+                                                <p>Tout au long de la réalisation, en corrigeant nos erreurs après les
+                                                    avoir cherchées et en faisant des plans et tableaux de nos adresses.
+                                                </p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC11.06</span>
+                                                <p>En créant le réseau, en configurant le poste Linux et en faisant la
+                                                    démonstration à notre professeur.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SAÉ 1.03 -->
+                        <div id="sae103" class="project-card project-card-expanded sae-accordion">
+                            <div class="project-card-content">
+                                <div class="project-card-header">
+                                    <h4 class="project-card-title">Découvrir un dispositif de transmission</h4>
+                                    <span class="project-card-code">SAÉ 1.03</span>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Contexte du projet</h5>
+                                    <p>La SAE 1.03 a représenté le projet le plus significatif du premier semestre. Réalisé par groupes de quatre, ce travail collaboratif consistait à assurer la connectivité Wi-Fi entre plusieurs salles. L'étude portait sur trois axes principaux : la confection physique du câblage, l'analyse de la puissance électrique des dispositifs et l'étude de la propagation du signal radio.</p>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Réalisation du câblage et infrastructure</h5>
+                                    <p>L'objectif était de déployer une couverture Wi-Fi pour les salles C100, C101 et C102. La structure reposait sur un point d'accès (AP) positionné en C100, piloté par un contrôleur Cisco WLC 5500 situé en C102.</p>
+                                    <ul>
+                                        <li><strong>Câblage structuré :</strong> Nous avons confectionné les cordons de liaison entre l'AP et la baie de brassage, ainsi que le raccordement des prises RJ45 femelles.</li>
+                                        <li><strong>Normes utilisées :</strong> Le déploiement a été effectué avec du câble S/FTP de catégorie 7 (norme ISO/IEC). Le raccordement des paires sur les connecteurs mâles et femelles a suivi strictement la norme T568B.</li>
+                                    </ul>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Mesures et métrologie réseau</h5>
+                                    <p>Afin de valider la qualité du signal, des relevés de terrain ont été effectués via les outils Wifi Analyzer (Android) et Acrylic Wifi Analyzer (Windows).</p>
+                                    <ul>
+                                        <li><strong>Analyse du signal :</strong> L'indicateur mesuré était le RSSI (Received Signal Strength Indicator). Exprimée en dBm, cette unité permet de quantifier la puissance du signal par rapport à une référence de 1 mW.</li>
+                                        <li><strong>Résultats :</strong> Les mesures sur la bande de fréquence 2,4 GHz ont mis en évidence une atténuation progressive du signal en fonction de la distance, avec une perte de performance notable au-delà de 30 mètres de la source.</li>
+                                    </ul>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Simulation de l'architecture logique</h5>
+                                    <p>Une modélisation de l'infrastructure a été réalisée sur le logiciel Cisco Packet Tracer afin de simuler le fonctionnement global du réseau :</p>
+                                    <ul>
+                                        <li><strong>Gestion centralisée :</strong> Un point d'accès léger (LAP-PT) a été configuré via le contrôleur WLC 5500.</li>
+                                        <li><strong>Services et administration :</strong> L'administration du contrôleur a été opérée depuis un poste client via un commutateur. Des serveurs dédiés assuraient les services DNS et la résolution du domaine "uha.fr".</li>
+                                        <li><strong>Interconnexion :</strong> Le routage entre le réseau local (10.129.10.0/24) et l'extérieur a été configuré sur un routeur Cisco 2811.</li>
+                                    </ul>
+                                    <div class="pdf-container">
+                                        <h6>Présentation</h6>
+                                        <iframe src="fichiers/Powerpoint%20Soutenance-1.pdf" class="pdf-viewer" title="Powerpoint Soutenance"></iframe>
+                                    </div>
+                                </div>
+
+                                <div class="project-section competences-collapsible">
+                                    <div class="competences-header"
+                                        onclick="this.parentElement.classList.toggle('open')">
+                                        <h5>Compétences validées</h5>
+                                        <div class="competences-badges">
+                                            <span class="competence-badge">AC12.01</span>
+                                            <span class="competence-badge">AC12.03</span>
+                                            <span class="competence-badge">AC12.05</span>
+                                        </div>
+                                        <span class="competences-toggle">▼</span>
+                                    </div>
+                                    <div class="competences-content">
+                                        <div class="competences-list">
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC12.01</span>
+                                                <p>Avec la mesure des signaux via Acrylic, l'application Android et les
+                                                    mesures PoE nous avons largement validé <em>Mesurer, analyser et
+                                                        commenter les signaux</em>.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC12.03</span>
+                                                <p><em>Déployer des supports de transmission</em> fait écho à la SAE
+                                                    dans son intégralité. Nous avons justement réussi à déployer un
+                                                    support qui était notre borne wifi.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC12.05</span>
+                                                <p>Lors de la présentation orale, nous avons dû présenter les choses de
+                                                    façon simplifiée et adaptée à tout public. Ce qui valide
+                                                    <em>Communiquer avec un tiers et adapter son discours à son
+                                                        interlocuteur</em>.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SAÉ 1.04 -->
+                        <div id="sae104" class="project-card project-card-expanded sae-accordion">
+                            <div class="project-card-content">
+                                <div class="project-card-header">
+                                    <h4 class="project-card-title">Se présenter sur internet</h4>
+                                    <span class="project-card-code">SAÉ 1.04</span>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Objectif</h5>
+                                    <p>L'objectif de cette SAÉ 1.04 intitulée "Se présenter sur Internet" est :</p>
+                                    <ul>
+                                        <li><strong>Réfléchir à son identité numérique :</strong> Comprendre les traces laissées sur Internet et leur impact sur la perception d'une personne.</li>
+                                        <li><strong>Construire une page de descriptif personnel dans le cadre professionnel :</strong> Créer une page web présentant son profil professionnel.</li>
+                                        <li><strong>Créer une page de présentation d'un centre d'intérêt :</strong> Inclure un résumé en anglais, ce qui implique de présenter un intérêt personnel ou un projet personnel de manière professionnelle.</li>
+                                    </ul>
+                                    <p>Ces objectifs visent à améliorer la maîtrise de son image et de sa réputation en ligne, essentielle dans un contexte professionnel. Les étudiants doivent également apprendre à gérer leur e-réputation, à protéger leur identité numérique, et à produire du contenu en ligne qui reflète positivement leur expertise et leur image.</p>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Problème rencontré : sélecteurs trop spécifiques ou pas assez spécifiques</h5>
+                                    <p><strong>Problème :</strong> Les styles ne s'appliquent pas comme prévu en raison de la spécificité des sélecteurs.</p>
+                                    <p><strong>Solution :</strong> Comprendre la spécificité des sélecteurs CSS. Utiliser des classes et des IDs de manière appropriée et éviter les sélecteurs trop complexes.</p>
+                                    <div class="project-image">
+                                        <img src="images/sae104-site.png" alt="Site web personnel" class="zoomable-image">
+                                    </div>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Problème de padding</h5>
+                                    <p><strong>Problème :</strong> Le padding (espacement intérieur d'un élément) ne s'affiche pas comme prévu, ce qui peut affecter la mise en page et l'alignement des éléments.</p>
+                                    <p><strong>Solutions :</strong></p>
+                                    <ul>
+                                        <li><strong>Comprendre le modèle de boîte (box model) :</strong> Le padding fait partie du modèle de boîte CSS, qui inclut la marge (margin), la bordure (border), le padding et le contenu.</li>
+                                        <li>L'utilisation de <code>float</code>, <code>position: absolute</code>, ou <code>overflow</code> peut affecter le comportement du padding.</li>
+                                    </ul>
+                                </div>
+
+                                <div class="project-resources project-resources-spaced">
+                                    <a href="fichiers/R%C3%A9flexion%20sur%20l%27Identit%C3%A9%20Num%C3%A9rique%20et%20l%27E-r%C3%A9putation%20SADEK%20Rayane-1.pdf" class="resource-link"
+                                        target="_blank">Réflexion sur l'Identité Numérique (PDF)</a>
+                                    <a href="https://github.com/TchoupietDoudou/SAE-14" class="resource-link" target="_blank">Dossier GitHub</a>
+                                </div>
+
+                                <div class="project-section competences-collapsible">
+                                    <div class="competences-header"
+                                        onclick="this.parentElement.classList.toggle('open')">
+                                        <h5>Compétences validées</h5>
+                                        <div class="competences-badges">
+                                            <span class="competence-badge">AC13.01</span>
+                                            <span class="competence-badge">AC13.04</span>
+                                        </div>
+                                        <span class="competences-toggle">▼</span>
+                                    </div>
+                                    <div class="competences-content">
+                                        <div class="competences-list">
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC13.01</span>
+                                                <p><em>Utiliser un système informatique et ses outils</em> — validée
+                                                    grâce à l'utilisation de <strong>Visual Studio Code</strong> ainsi
+                                                    que <strong>GitHub avec git</strong>. VS Code m'a permis de coder le
+                                                    site avec ses extensions. GitHub et git permettent d'héberger le
+                                                    site et de créer des versions des fichiers.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC13.04</span>
+                                                <p><em>Connaître l'architecture et les technologies d'un site Web</em> —
+                                                    en créant et hébergeant mon propre site. J'ai dû organiser
+                                                    l'ensemble des fichiers pour que le site fonctionne avec une
+                                                    architecture professionnelle.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SAÉ 1.05 -->
+                        <div id="sae105" class="project-card project-card-expanded sae-accordion">
+                            <div class="project-card-content">
+                                <div class="project-card-header">
+                                    <h4 class="project-card-title">Traiter des données</h4>
+                                    <span class="project-card-code">SAÉ 1.05</span>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Qu'est-ce que l'attaque de l'homme du milieu</h5>
+                                    <p>Les attaques de l'homme du milieu représentent une menace sérieuse pour la sécurité des communications sur Internet. La mise en place de mesures de sécurité appropriées, la sensibilisation et la vigilance peuvent aider à protéger contre ces types d'attaques.</p>
+                                    <div class="project-image">
+                                        <img src="images/sae105-hdm.png" alt="Schéma de l'attaque Man-in-the-Middle" class="zoomable-image">
+                                    </div>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Difficultés rencontrées</h5>
+                                    <div class="difficulty-item">
+                                        <p><strong>Problème 1 : Scapy ne fonctionne pas sous Windows</strong></p>
+                                        <p><em>Solution :</em> Scapy a des limitations sous Windows en raison de la pile de réseau du système d'exploitation. Essayez d'utiliser la bibliothèque WinPcap, qui est un portage Windows de la bibliothèque libpcap populaire. Assurez-vous également de lancer Scapy en tant qu'administrateur.</p>
+                                    </div>
+                                    <div class="difficulty-item">
+                                        <p><strong>Problème 2 : Scapy ne fonctionne pas avec Python 3</strong></p>
+                                        <p><em>Solution :</em> Scapy est compatible avec Python 3, mais certaines anciennes versions de Scapy peuvent ne pas fonctionner avec Python 3. Assurez-vous d'utiliser la dernière version de Scapy. Vérifiez également si le module scapy.all est importé correctement.</p>
+                                    </div>
+                                    <div class="difficulty-item">
+                                        <p><strong>Problème 3 : Problèmes de conception de paquets avec Scapy</strong></p>
+                                        <p><em>Solution :</em> Vérifiez si le paquet est correctement conçu en utilisant la classe Packet. Assurez-vous de définir les en-têtes de protocole et la charge utile correctement. Vérifiez également si le paquet est correctement sérialisé en utilisant la fonction bytes().</p>
+                                    </div>
+                                </div>
+
+                                <div class="project-resources project-resources-spaced">
+                                    <a href="fichiers/snifv2.txt" class="resource-link" target="_blank">snifv2</a>
+                                    <a href="fichiers/hdmv2.txt" class="resource-link" target="_blank">hdmv2</a>
+                                </div>
+
+                                <div class="project-section competences-collapsible">
+                                    <div class="competences-header"
+                                        onclick="this.parentElement.classList.toggle('open')">
+                                        <h5>Compétences validées</h5>
+                                        <div class="competences-badges">
+                                            <span class="competence-badge">AC13.01</span>
+                                            <span class="competence-badge">AC13.02</span>
+                                            <span class="competence-badge">AC13.03</span>
+                                            <span class="competence-badge">AC13.04</span>
+                                            <span class="competence-badge">AC13.05</span>
+                                            <span class="competence-badge">AC13.06</span>
+                                        </div>
+                                        <span class="competences-toggle">▼</span>
+                                    </div>
+                                    <div class="competences-content">
+                                        <div class="competences-list">
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC13.01</span>
+                                                <p><em>Utiliser un système informatique et ses outils</em> — en
+                                                    travaillant avec la librairie Scapy sous Visual Studio Code.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC13.02</span>
+                                                <p><em>Lire, exécuter, corriger et modifier un programme</em> — tout au
+                                                    long du projet en travaillant sur les deux scripts Python.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC13.03</span>
+                                                <p><em>Traduire un algorithme</em> — dès le début du projet, en
+                                                    établissant le plan de ce que l'on devait faire.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC13.04</span>
+                                                <p><em>Connaître l'architecture et les technologies web</em> — les
+                                                    protocoles ARP et IP utilisés pour l'attaque.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC13.05</span>
+                                                <p><em>Choisir les mécanismes de gestion de données adaptés</em> — en
+                                                    choisissant Scapy pour manipuler les trames réseau.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC13.06</span>
+                                                <p><em>S'intégrer dans un environnement collaboratif</em> — travail en
+                                                    binôme en salle informatique de l'IUT.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SAÉ 2.01 -->
+                        <div id="sae201" class="project-card project-card-expanded sae-accordion">
+                            <div class="project-card-content">
+                                <div class="project-card-header">
+                                    <h4 class="project-card-title">Construire un réseau informatique pour une petite
+                                        structure</h4>
+                                    <span class="project-card-code">SAÉ 2.01</span>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Contexte du projet</h5>
+                                    <p>Ce projet individuel visait à consolider nos compétences en administration d'équipements réseaux. L'objectif principal était de concevoir une infrastructure locale sécurisée, composée de routeurs et de commutateurs, en appliquant des politiques de sécurité strictes.</p>
+                                    <p>La segmentation du réseau reposait sur la création de plusieurs VLANs : Administration, Développeur et Administrateur. Cette architecture a nécessité un découpage d'adressage IP optimisé, une configuration du routage inter-VLAN, puis l'application de règles de filtrage. Le projet incluait également le déploiement de services applicatifs et l'interconnexion de ma simulation avec celles d'autres étudiants.</p>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Simulation et configuration sur GNS3</h5>
+                                    <p>La modélisation du réseau a été effectuée sur le logiciel GNS3, environnement tournant sous Debian Linux.</p>
+                                    <ul>
+                                        <li><strong>Infrastructure et redondance :</strong> Après le déploiement des équipements, j'ai configuré les interfaces et l'adressage IP. Afin d'optimiser le trafic et d'assurer une haute disponibilité en cas de défaillance, trois liens d'agrégation ont été mis en place entre les commutateurs.</li>
+                                        <li><strong>Routage et services :</strong> Le routage a été configuré pour permettre l'échange des tables de routage entre les routeurs, en utilisant notamment un commutateur de niveau 3 (Switch L3). En complément, j'ai déployé un serveur Web et un serveur FTP.</li>
+                                        <li><strong>Sécurité et interconnexion :</strong> Des listes de contrôle d'accès (ACL) ont été paramétrées pour sécuriser les échanges lors de l'interconnexion avec les réseaux tiers.</li>
+                                    </ul>
+                                    <div class="project-image">
+                                        <img src="images/sae201-gns3.png" alt="Schéma réseau GNS3" class="zoomable-image">
+                                    </div>
+                                    <div class="project-resources project-resources-spaced">
+                                        <a href="fichiers/SAE-201-Commandes.txt" class="resource-link" target="_blank">Fichier de commandes</a>
+                                    </div>
+                                </div>
+
+                                <div class="project-section competences-collapsible">
+                                    <div class="competences-header"
+                                        onclick="this.parentElement.classList.toggle('open')">
+                                        <h5>Compétences validées</h5>
+                                        <div class="competences-badges">
+                                            <span class="competence-badge">AC11.02</span>
+                                            <span class="competence-badge">AC11.03</span>
+                                            <span class="competence-badge">AC11.04</span>
+                                            <span class="competence-badge">AC11.05</span>
+                                            <span class="competence-badge">AC11.06</span>
+                                        </div>
+                                        <span class="competences-toggle">▼</span>
+                                    </div>
+                                    <div class="competences-content">
+                                        <div class="competences-list">
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC11.02</span>
+                                                <p>Le projet a participé à la compréhension de l'architecture et des
+                                                    fondements des systèmes numériques.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC11.03</span>
+                                                <p>Validé en configurant : les IPs, les VLANs, le serveur Web Linux, le
+                                                    routage et le NAT.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC11.04</span>
+                                                <p>En utilisant GNS3 sous Debian, en important les images des routeurs
+                                                    et PCs et en exportant mes configurations.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC11.05</span>
+                                                <p>Principalement durant la configuration des routeurs et switch pour
+                                                    identifier et corriger les dysfonctionnements.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC11.06</span>
+                                                <p>Avec l'importation des images et la configuration des PCs et des
+                                                    serveurs Linux.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SAÉ 2.03 -->
+                        <div id="sae203" class="project-card project-card-expanded sae-accordion">
+                            <div class="project-card-content">
+                                <div class="project-card-header">
+                                    <h4 class="project-card-title">Mettre en place une solution informatique pour
+                                        l'entreprise</h4>
+                                    <span class="project-card-code">SAÉ 2.03</span>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>BUT</h5>
+                                    <p>Cette SAE fait suite à nos cours sur le web dynamique ainsi qu'à l'utilisation des CRUD (CREATE, READ, UPDATE, DELETE). Nous avons dû, en groupe, créer un site web sur un thème donné. Pour notre part, le sujet était de créer un site web pour la gestion des absences.</p>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Objectif</h5>
+                                    <p>Ce projet vise à créer un site web dynamique de gestion du trafic aérien. Il permettra aux utilisateurs d'ajouter, de modifier, de supprimer et de manipuler des données liées aux aéroports, aux pistes d'atterrissage, aux compagnies aériennes, aux types d'avions, aux avions et aux vols. La base de données sera hébergée sous Windows, tandis que la partie web sera sur un serveur Linux. Le site inclura des fonctionnalités de saisie de nouveaux avions, pistes et vols, tout en vérifiant la disponibilité des pistes pour les atterrissages. Il proposera également l'importation de vols à partir de fichiers et la génération de fiches de vols pour des aéroports spécifiques et des périodes données.</p>
+                                </div>
+
+                                <div class="project-section">
+                                    <div class="pdf-container">
+                                        <h6>SAE 2.03</h6>
+                                        <iframe src="fichiers/sae2.03.pdf" class="pdf-viewer" title="SAE 2.03"></iframe>
+                                    </div>
+                                    <div class="pdf-container">
+                                        <h6>SAE 2.03 Procédure</h6>
+                                        <iframe src="fichiers/SAE2.03%20Proc%C3%A9dure.pdf" class="pdf-viewer" title="SAE 2.03 Procédure"></iframe>
+                                    </div>
+                                </div>
+
+                                <div class="project-section competences-collapsible">
+                                    <div class="competences-header"
+                                        onclick="this.parentElement.classList.toggle('open')">
+                                        <h5>Compétences validées</h5>
+                                        <div class="competences-badges">
+                                            <span class="competence-badge">AC13.01</span>
+                                            <span class="competence-badge">AC13.02</span>
+                                            <span class="competence-badge">AC13.03</span>
+                                            <span class="competence-badge">AC13.04</span>
+                                            <span class="competence-badge">AC13.05</span>
+                                            <span class="competence-badge">AC13.06</span>
+                                        </div>
+                                        <span class="competences-toggle">▼</span>
+                                    </div>
+                                    <div class="competences-content">
+                                        <div class="competences-list">
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC13.01</span>
+                                                <p><em>Utiliser un système informatique et ses outils</em> — VMs
+                                                    Windows/Linux, MySQL, Apache2, VS Code, Git/GitHub, Firefox.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC13.02</span>
+                                                <p><em>Lire, exécuter, corriger et modifier un programme</em> — création
+                                                    du code en Django, Python, HTML et CSS (vues, routes, urls, models,
+                                                    formulaires).</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC13.03</span>
+                                                <p><em>Traduire un algorithme</em> — en analysant les besoins du sujet
+                                                    pour créer l'application respectant le cahier des charges.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC13.04</span>
+                                                <p><em>Connaître l'architecture d'un site Web</em> — mise en place des
+                                                    pages web sur le serveur Linux Apache2.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC13.05</span>
+                                                <p><em>Choisir les mécanismes de gestion de données</em> — MySQL sur la
+                                                    VM Windows pour stocker les données de l'application.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC13.06</span>
+                                                <p><em>S'intégrer dans un environnement collaboratif</em> — diagramme de
+                                                    Gantt, GitHub et rédaction d'une fiche procédure.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- SAÉ 2.04 -->
+                        <div id="sae204" class="project-card project-card-expanded sae-accordion">
+                            <div class="project-card-content">
+                                <div class="project-card-header">
+                                    <h4 class="project-card-title">Projet intégratif</h4>
+                                    <span class="project-card-code">SAÉ 2.04</span>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Contexte du projet</h5>
+                                    <p>Cette SAE de synthèse avait pour objectif de valider l'ensemble des compétences acquises durant la première année du BUT Réseaux et Télécoms. Le projet consistait à déployer une infrastructure complète intégrant la configuration réseau physique, la téléphonie sur IP, le développement d'une application web avec base de données et la gestion de flux de données distants.</p>
+                                    <p>L'environnement matériel, manipulé en équipe de trois, comprenait quatre postes de travail, un téléphone IP ainsi qu'un routeur et un commutateur Cisco.</p>
+                                </div>
+
+                                <!-- Infrastructure Réseau et Services -->
+                                <div class="project-section">
+                                    <h5>Infrastructure Réseau et Services</h5>
+                                    <p>La première phase a consisté en la mise en place de l'architecture physique (câblage et réinitialisation des équipements) et logique :</p>
+                                    <ul>
+                                        <li><strong>Segmentation :</strong> Création de quatre VLANs (Voix, Utilisateur, Serveurs, Administration) utilisant un adressage avec un masque /26.</li>
+                                        <li><strong>Services et Sécurité :</strong> Implémentation de listes de contrôle d'accès (ACL) et déploiement des services DHCP, DNS, FTP et Web. J'ai personnellement pris en charge la configuration des services DNS, FTP ainsi que la structure du serveur Web.</li>
+                                    </ul>
+                                </div>
+
+                                <div class="project-section competences-collapsible">
+                                    <div class="competences-header"
+                                        onclick="this.parentElement.classList.toggle('open')">
+                                        <h5>Compétences Réseau</h5>
+                                        <div class="competences-badges">
+                                            <span class="competence-badge">AC11.01</span>
+                                            <span class="competence-badge">AC11.03</span>
+                                            <span class="competence-badge">AC11.04</span>
+                                            <span class="competence-badge">AC11.05</span>
+                                            <span class="competence-badge">AC11.06</span>
+                                            <span class="competence-badge">AC12.03</span>
+                                            <span class="competence-badge">AC13.06</span>
+                                        </div>
+                                        <span class="competences-toggle">▼</span>
+                                    </div>
+                                    <div class="competences-content">
+                                        <div class="competences-list">
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC11.01</span>
+                                                <p>Branchement du matériel et alimentation PoE.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC11.03</span>
+                                                <p>Configuration IP, DNS, DHCP et VLANs.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC11.04</span>
+                                                <p>Administration des réseaux et services.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC11.05</span>
+                                                <p>Règles ACL et résolution de problèmes de câblage/configuration.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC11.06</span>
+                                                <p>Installation des VM Linux Debian et Windows Serveur 2019.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC12.03</span>
+                                                <p>Déploiement des supports de transmission.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC13.06</span>
+                                                <p>Travail collaboratif pour le plan réseau et le câblage.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Gestion et Persistance des Données -->
+                                <div class="project-section">
+                                    <h5>Gestion et Persistance des Données</h5>
+                                    <p>Cette partie concernait l'acquisition et le stockage de données environnementales :</p>
+                                    <ul>
+                                        <li><strong>Flux de données :</strong> Utilisation du protocole MQTT pour la récupération des données et leur transfert vers une base de données MySQL.</li>
+                                        <li><strong>Traitement :</strong> Les informations reçues (identifiant, localisation, horodatage, température) ont été traitées et réparties dans des tables relationnelles optimisées.</li>
+                                        <li><strong>Fiabilité :</strong> Intégration d'un mécanisme de cache dans le script de récupération afin de garantir l'intégrité des données en cas de rupture de la connectivité.</li>
+                                    </ul>
+                                </div>
+
+                                <div class="project-section competences-collapsible">
+                                    <div class="competences-header"
+                                        onclick="this.parentElement.classList.toggle('open')">
+                                        <h5>Compétences Données</h5>
+                                        <div class="competences-badges">
+                                            <span class="competence-badge">AC12.01</span>
+                                            <span class="competence-badge">AC12.02</span>
+                                            <span class="competence-badge">AC13.01</span>
+                                            <span class="competence-badge">AC13.02</span>
+                                            <span class="competence-badge">AC13.03</span>
+                                            <span class="competence-badge">AC13.05</span>
+                                        </div>
+                                        <span class="competences-toggle">▼</span>
+                                    </div>
+                                    <div class="competences-content">
+                                        <div class="competences-list">
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC12.01</span>
+                                                <p>Réception des données via protocole MQTT.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC12.02</span>
+                                                <p>Transmission des données et schéma relationnel.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC13.01</span>
+                                                <p>Mise en place de MySQL et des tables.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC13.02</span>
+                                                <p>Création du script Python de réception.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC13.03</span>
+                                                <p>Traduction de l'algorithme pour le script MQTT.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC13.05</span>
+                                                <p>Choix de MySQL pour le stockage des capteurs.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Développement de l'Interface Web -->
+                                <div class="project-section">
+                                    <h5>Développement de l'Interface Web</h5>
+                                    <p>Nous avons conçu une plateforme de supervision pour exploiter les données collectées :</p>
+                                    <ul>
+                                        <li><strong>Environnement :</strong> Application développée avec le framework Django (Python), hébergée sur un serveur Apache2 sous Linux.</li>
+                                        <li><strong>Fonctionnalités :</strong> Affichage des mesures sous forme de tableaux dynamiques, outils de filtrage, génération de graphiques de température en temps réel et option d'exportation au format CSV.</li>
+                                    </ul>
+                                </div>
+
+                                <div class="project-section competences-collapsible">
+                                    <div class="competences-header"
+                                        onclick="this.parentElement.classList.toggle('open')">
+                                        <h5>Compétences Web</h5>
+                                        <div class="competences-badges">
+                                            <span class="competence-badge">AC11.02</span>
+                                            <span class="competence-badge">AC13.01</span>
+                                            <span class="competence-badge">AC13.02</span>
+                                            <span class="competence-badge">AC13.04</span>
+                                        </div>
+                                        <span class="competences-toggle">▼</span>
+                                    </div>
+                                    <div class="competences-content">
+                                        <div class="competences-list">
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC11.02</span>
+                                                <p>Utilisation de Django pour visualiser les données.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC13.01</span>
+                                                <p>Environnement virtuel et projet Django sur GitHub.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC13.02</span>
+                                                <p>Création et adaptation de l'application.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC13.04</span>
+                                                <p>Déploiement sur serveur Apache2.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Solution de Téléphonie IP -->
+                                <div class="project-section">
+                                    <h5>Solution de Téléphonie IP</h5>
+                                    <p>Le volet Téléphonie a porté sur la mise en service d'une solution de communication unifiée :</p>
+                                    <ul>
+                                        <li><strong>Déploiement :</strong> Installation de softphones (Linphone) sur le VLAN Utilisateur et configuration d'un téléphone IP matériel sur le VLAN Voix.</li>
+                                        <li><strong>Validation :</strong> Réalisation de tests d'appels audio et de visioconférences entre les trois terminaux pour valider l'interopérabilité et la qualité de service.</li>
+                                    </ul>
+                                </div>
+
+                                <div class="project-section competences-collapsible">
+                                    <div class="competences-header"
+                                        onclick="this.parentElement.classList.toggle('open')">
+                                        <h5>Compétences Téléphonie</h5>
+                                        <div class="competences-badges">
+                                            <span class="competence-badge">AC11.01</span>
+                                            <span class="competence-badge">AC11.03</span>
+                                            <span class="competence-badge">AC12.03</span>
+                                            <span class="competence-badge">AC12.04</span>
+                                            <span class="competence-badge">AC12.05</span>
+                                        </div>
+                                        <span class="competences-toggle">▼</span>
+                                    </div>
+                                    <div class="competences-content">
+                                        <div class="competences-list">
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC11.01</span>
+                                                <p>Alimentation PoE du téléphone matériel.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC11.03</span>
+                                                <p>Configuration des IPs des téléphones.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC12.03</span>
+                                                <p>Raccordement des postes au réseau.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC12.04</span>
+                                                <p>Connexion des systèmes de ToIP.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC12.05</span>
+                                                <p>Tests d'appels et visiophonie à trois.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="project-resources project-resources-spaced">
+                                    <a href="fichiers/Fiche_portfolio_SAE204_Intgrative.pdf" class="resource-link" download target="_blank">Fiche portfolio SAE 2.04 Intégrative</a>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- RACCOURCIS ANNÉES -->
+    <nav class="year-shortcuts">
+        <div class="container">
+            <p class="year-shortcuts-label">Accès rapide :</p>
+            <div class="year-shortcuts-links">
+                <a href="but1.html" class="year-shortcut active">BUT 1</a>
+                <a href="but2.html" class="year-shortcut">BUT 2</a>
+                <a href="but3.html" class="year-shortcut">BUT 3</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 — Portfolio BUT R&T Cybersécurité</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+
+<!-- Mirrored from fritschymatheo.github.io/Portfolio/but1.html by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 07 Feb 2026 20:32:42 GMT -->
+</html>

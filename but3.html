@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projets BUT 3">
+    <title>BUT 3 | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="nav-logo">Portfolio</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="projet.html" class="active">Projets</a></li>
+                <li><a href="compétences.html">Compétences</a></li>
+            </ul>
+            <div class="nav-toggle"><span></span><span></span><span></span></div>
+        </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main style="padding-top: 90px;">
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h1>BUT 3 — Troisième Année</h1>
+                    <p>Projets, SAÉs et missions d'alternance en troisième année de BUT R&T Cybersécurité</p>
+                </div>
+
+                <!-- SAÉs ET PROJETS -->
+                <div id="saes" class="competence-group">
+                    <div class="competence-header">
+                        <div class="competence-title">
+                            <h3>SAÉs et Projets</h3>
+                            <p>Situations d'Apprentissage et d'Évaluation réalisées en BUT 3</p>
+                        </div>
+                    </div>
+                    <div class="projects-grid">
+                        <!-- SAÉ 5.Cyber.03 -->
+                        <article id="sae5cyber03" class="project-card project-card-expanded sae-accordion">
+                            <div class="project-card-content">
+                                <div class="project-card-header">
+                                    <h4 class="project-card-title">Assurer la sécurisation et la supervision avancées
+                                        d'un SI</h4>
+                                    <span class="project-card-code">SAÉ 5.Cyber.03_FA</span>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Contexte et objectifs</h5>
+                                    <p>Cette SAÉ individuelle était dédiée à la préparation et au passage de la certification officielle Stormshield. L'objectif était de consolider nos compétences en sécurité périmétrique à travers une formation intensive de deux semaines, basée sur les supports et les standards de l'éditeur.</p>
+                                </div>
+
+                                <div class="project-section">
+                                    <div class="pdf-container">
+                                        <h6>SADEK Rayane — Stormshield</h6>
+                                        <iframe src="fichiers/SADEK_Rayane_Stormshield.pdf" class="pdf-viewer" title="SADEK Rayane Stormshield"></iframe>
+                                    </div>
+                                </div>
+
+                                <div class="project-section competences-collapsible">
+                                    <div class="competences-header"
+                                        onclick="this.parentElement.classList.toggle('open')">
+                                        <h5>Compétences validées</h5>
+                                        <div class="competences-badges">
+                                            <span class="competence-badge">AC34.02Cyber</span>
+                                            <span class="competence-badge">AC34.04Cyber</span>
+                                        </div>
+                                        <span class="competences-toggle">▼</span>
+                                    </div>
+                                    <div class="competences-content">
+                                        <div class="competences-list">
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC34.02Cyber</span>
+                                                <p><em>Mettre en œuvre des outils avancés de sécurisation d'une
+                                                        infrastructure du réseau</em> — en étudiant et configurant les
+                                                    pare-feux StormShield, leurs règles de filtrage avancées et leurs
+                                                    fonctionnalités de protection.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC34.04Cyber</span>
+                                                <p><em>Proposer une architecture sécurisée de système d'information</em>
+                                                    — en comprenant comment intégrer un pare-feu StormShield dans une
+                                                    architecture réseau d'entreprise pour garantir sa sécurité.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- SECTION ALTERNANCE -->
+                <div id="alternance" class="competence-group alternance-highlight">
+                    <div class="competence-header">
+                        <div class="competence-title">
+                            <h3>Alternance — Expérience Professionnelle</h3>
+                            <p>Missions réalisées en entreprise durant l'alternance</p>
+                        </div>
+                    </div>
+                    <div class="projects-grid">
+                        <!-- Mission Administrer -->
+                        <article id="mission-admin" class="project-card project-card-expanded sae-accordion">
+                            <div class="project-card-content">
+                                <div class="project-card-header">
+                                    <h4 class="project-card-title">Migration Windows 11 | 650 Postes (France)</h4>
+                                    <span class="project-card-code">Compétence Administrer</span>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Contexte</h5>
+                                    <p>Gestion de l'obsolescence et sécurisation du parc informatique mondial avant la fin du support Windows 10.</p>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Compétences & Réalisations</h5>
+                                    <ul>
+                                        <li><strong>Ingénierie Système :</strong> Création et déploiement d'images de référence (W11 24H2) via Sysprep et SCCM.</li>
+                                        <li><strong>Déploiement Hybride :</strong> Mix stratégique entre renouvellement (Leasing Dell/Bechtle), upgrade matériel (RAM/SSD) et migration logicielle à distance.</li>
+                                        <li><strong>Maîtrise Technique :</strong> Clonage de masse (Macrium Reflect), gestion de l'Active Directory, et sécurisation des données (BitLocker, OneDrive).</li>
+                                        <li><strong>Gestion de Projet :</strong> Coordination d'une équipe scindée en 3 pôles (Production, Support, Logistique) et gestion des flux de stock.</li>
+                                    </ul>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Résultats</h5>
+                                    <ul>
+                                        <li>55% du parc migré à mi-parcours malgré des délais logistiques tendus.</li>
+                                        <li>Standardisation du parc vers des performances accrues (32 Go RAM / 512 Go SSD).</li>
+                                        <li>Continuité de service assurée pour plus de 500 utilisateurs.</li>
+                                    </ul>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Galerie Migration W11</h5>
+                                    <div class="w11-carousel" id="w11-carousel">
+                                        <button type="button" class="w11-carousel-btn w11-carousel-prev" aria-label="Précédent">‹</button>
+                                        <div class="w11-carousel-viewport">
+                                            <div class="w11-carousel-track">
+                                                <div class="w11-carousel-slide active">
+                                                    <video src="images/W11-1.mp4" controls muted loop playsinline></video>
+                                                </div>
+                                                <div class="w11-carousel-slide">
+                                                    <img src="images/W11-2.jpg" alt="Migration Windows 11 - 2">
+                                                </div>
+                                                <div class="w11-carousel-slide">
+                                                    <video src="images/W11-3.mp4" controls muted loop playsinline></video>
+                                                </div>
+                                                <div class="w11-carousel-slide">
+                                                    <video src="images/W11-4.mp4" controls muted loop playsinline></video>
+                                                </div>
+                                                <div class="w11-carousel-slide">
+                                                    <img src="images/W11-5.jpg" alt="Migration Windows 11 - 5">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <button type="button" class="w11-carousel-btn w11-carousel-next" aria-label="Suivant">›</button>
+                                        <div class="w11-carousel-dots" aria-hidden="true">
+                                            <button type="button" class="w11-carousel-dot active" data-index="0" aria-label="Slide 1"></button>
+                                            <button type="button" class="w11-carousel-dot" data-index="1" aria-label="Slide 2"></button>
+                                            <button type="button" class="w11-carousel-dot" data-index="2" aria-label="Slide 3"></button>
+                                            <button type="button" class="w11-carousel-dot" data-index="3" aria-label="Slide 4"></button>
+                                            <button type="button" class="w11-carousel-dot" data-index="4" aria-label="Slide 5"></button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="project-section competences-collapsible">
+                                    <div class="competences-header"
+                                        onclick="this.parentElement.classList.toggle('open')">
+                                        <h5>Situations professionnelles validées</h5>
+                                        <span class="competences-toggle">▼</span>
+                                    </div>
+                                    <div class="competences-content">
+                                        <div class="competences-list">
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC33.02</span>
+                                                <p><em>Environnement collaboratif (équipes IT, fournisseurs)</em></p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC33.04</span>
+                                                <p><em>Déploiement et maintien d'une solution informatique</em></p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC23.04</span>
+                                                <p><em>Interaction avec AD et gestion du parc</em></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Mission Sécuriser -->
+                        <article id="mission-securite" class="project-card project-card-expanded sae-accordion">
+                            <div class="project-card-content">
+                                <div class="project-card-header">
+                                    <h4 class="project-card-title">Audit et Optimisation de la Continuité Électrique (EATON)</h4>
+                                    <span class="project-card-code">Compétence Sécuriser</span>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Objectif du projet</h5>
+                                    <p>Garantir la disponibilité 24h/24 des infrastructures critiques (Serveurs et Téléphonie PABX) en cas de coupure de courant. Ma mission consistait à auditer un parc vieillissant de 5 onduleurs et 14 batteries (EBM), diagnostiquer les pannes signalées par des alertes sonores, et rééquilibrer la consommation électrique pour optimiser la durée de vie du matériel.</p>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Actions réalisées</h5>
+                                    <ul>
+                                        <li><strong>Audit et Diagnostic :</strong> Identification de batteries défaillantes à l'aide d'un multimètre et de tests de décharge réelle. Pour contourner les limitations techniques (onduleurs utilisés à moins de 10%), j'ai utilisé une charge fictive (radiateur 1000W) pour forcer le test système.</li>
+                                        <li><strong>Rééquilibrage de Charge :</strong> Analyse de la consommation de chaque serveur. J'ai redistribué les branchements pour passer d'un onduleur surchargé à 51% vers une répartition homogène de 35% sur l'ensemble du cluster.</li>
+                                        <li><strong>Maintenance Curative :</strong> Retrait des composants défectueux et réorganisation des modules de batteries (EBM) pour privilégier l'autonomie du rack serveur par rapport au rack réseau.</li>
+                                        <li><strong>Analyse de Cycle de Vie :</strong> Étude des numéros de série pour anticiper les pannes futures dues à l'usure chimique des batteries achetées simultanément.</li>
+                                    </ul>
+                                    <figure class="project-figure">
+                                        <img src="images/auditeaton.png" alt="Audit EATON - Continuité électrique" class="zoomable-image">
+                                    </figure>
+                                </div>
+
+                                <div class="project-section competences-collapsible">
+                                    <div class="competences-header"
+                                        onclick="this.parentElement.classList.toggle('open')">
+                                        <h5>Situations professionnelles validées</h5>
+                                        <span class="competences-toggle">▼</span>
+                                    </div>
+                                    <div class="competences-content">
+                                        <div class="competences-list">
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC34.01</span>
+                                                <p><em>Analyse de risque :</em> Évaluation des points de rupture de l'alimentation et calcul des impacts d'une panne sur la production (Usine/Siège).</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC34.02</span>
+                                                <p><em>Outils avancés de sécurité :</em> Utilisation d'instruments de mesure physiques (multimètre) et de logiciels de gestion d'énergie (Eaton IPM).</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC34.04</span>
+                                                <p><em>Architecture SI sécurisée :</em> Mise en œuvre d'une redondance électrique physique (alimentation croisée des serveurs sur plusieurs sources distinctes).</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- RACCOURCIS ANNÉES -->
+    <nav class="year-shortcuts">
+        <div class="container">
+            <p class="year-shortcuts-label">Accès rapide :</p>
+            <div class="year-shortcuts-links">
+                <a href="but1.html" class="year-shortcut">BUT 1</a>
+                <a href="but2.html" class="year-shortcut">BUT 2</a>
+                <a href="but3.html" class="year-shortcut active">BUT 3</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 — Portfolio BUT R&T Cybersécurité</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+
+<!-- Mirrored from fritschymatheo.github.io/Portfolio/but3.html by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 07 Feb 2026 20:32:43 GMT -->
+</html>

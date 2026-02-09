@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projets BUT 2">
+    <title>BUT 2 | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="nav-logo">Portfolio</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="projet.html" class="active">Projets</a></li>
+                <li><a href="compétences.html">Compétences</a></li>
+            </ul>
+            <div class="nav-toggle"><span></span><span></span><span></span></div>
+        </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main style="padding-top: 90px;">
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h1>BUT 2 — Deuxième Année</h1>
+                    <p>Projets, alternance et SAÉs réalisés en deuxième année de BUT R&T (parcours Cybersécurité)</p>
+                </div>
+
+                <!-- SAÉs ET PROJETS -->
+                <div id="saes" class="competence-group">
+                    <div class="competence-header">
+                        <div class="competence-title">
+                            <h3>SAÉs et Projets</h3>
+                            <p>Situations d'Apprentissage et d'Évaluation réalisées en BUT 2</p>
+                        </div>
+                    </div>
+                    <div class="projects-grid">
+                        <!-- SAÉ 3.01 -->
+                        <article id="sae301" class="project-card project-card-expanded sae-accordion">
+                            <div class="project-card-content">
+                                <div class="project-card-header">
+                                    <h4 class="project-card-title">Mettre en œuvre un système de transmission</h4>
+                                    <span class="project-card-code">SAÉ 3.01</span>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>BUT</h5>
+                                    <p>Dans cette SAE, l'objectif était de comprendre le fonctionnement d'une prise connectée WiFi, en identifiant les différents composants nécessaires à son fonctionnement, ainsi que les aspects logiciels et matériels impliqués dans sa mise en œuvre.</p>
+                                    <p>Le projet a permis d'aborder plusieurs dimensions techniques, notamment :</p>
+                                    <ul>
+                                        <li>Le développement de code embarqué pour piloter la prise.</li>
+                                        <li>La création d'une interface web permettant de contrôler l'allumage et l'extinction à distance.</li>
+                                        <li>La réalisation de schémas électriques pour assurer l'alimentation et l'intégration des composants électroniques.</li>
+                                    </ul>
+                                    <div class="project-images-grid" style="display: flex; flex-direction: column; gap: 1rem; margin-top: 1rem;">
+                                        <div class="project-image">
+                                            <img src="images/sae301-app.png" alt="Application de contrôle de la prise" class="zoomable-image">
+                                        </div>
+                                        <div class="project-image">
+                                            <img src="images/sae301-block.png" alt="Schéma bloc du système" class="zoomable-image">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="project-section competences-collapsible">
+                                    <div class="competences-header" onclick="this.parentElement.classList.toggle('open')">
+                                        <h5>Compétences validées</h5>
+                                        <div class="competences-badges">
+                                            <span class="competence-badge">AC12.01</span>
+                                            <span class="competence-badge">AC12.03</span>
+                                            <span class="competence-badge">AC22.02</span>
+                                            <span class="competence-badge">AC22.04</span>
+                                            <span class="competence-badge">AC22.05</span>
+                                        </div>
+                                        <span class="competences-toggle">▼</span>
+                                    </div>
+                                    <div class="competences-content">
+                                        <div class="competences-list">
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC12.01</span>
+                                                <p>Développer un programme pour piloter la prise (allumage/extinction).</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC12.03</span>
+                                                <p>Utiliser les bibliothèques adaptées à l'embarqué (ESP8266, ESP32, etc.).</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC22.02</span>
+                                                <p>Créer une interface web simple pour commande à distance (HTML/CSS/JS embarqué).</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC22.04</span>
+                                                <p>Gérer les entrées/sorties numériques (relai, LED).</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC22.05</span>
+                                                <p>Intégrer matériel et logiciel pour contrôler un système physique.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- SAÉ 3.02 -->
+                        <article id="sae302" class="project-card project-card-expanded sae-accordion">
+                            <div class="project-card-content">
+                                <div class="project-card-header">
+                                    <h4 class="project-card-title">Développer des applications communicantes</h4>
+                                    <span class="project-card-code">SAÉ 3.02</span>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>BUT</h5>
+                                    <p>Le but de cette SAE est de développer une application client/serveur permettant à un utilisateur d'envoyer un programme à un serveur distant pour qu'il soit exécuté. Ce projet vise à comprendre les bases de la communication réseau entre deux machines, la gestion des ports, ainsi que l'exécution et le retour de résultats à distance.</p>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Objectif</h5>
+                                    <p><strong>Créer un serveur capable de :</strong></p>
+                                    <ul>
+                                        <li>Répondre à des requêtes clients.</li>
+                                        <li>Refuser une nouvelle connexion si un autre programme est déjà en cours d'exécution.</li>
+                                        <li>Accepter un programme, le compiler si nécessaire, l'exécuter, puis renvoyer les résultats au client.</li>
+                                        <li>Être lancé avec un port spécifié en ligne de commande (possibilité de lancer plusieurs serveurs).</li>
+                                    </ul>
+                                    <p><strong>Créer un client avec interface graphique permettant :</strong></p>
+                                    <ul>
+                                        <li>À l'utilisateur de sélectionner et envoyer un programme.</li>
+                                        <li>De saisir le nom ou l'IP du serveur.</li>
+                                        <li>De gérer le refus d'un serveur (en proposant une autre IP ou un autre port sans fermer l'application).</li>
+                                        <li>D'afficher un compteur de temps pendant l'exécution.</li>
+                                        <li>De récupérer et afficher les résultats envoyés par le serveur.</li>
+                                    </ul>
+                                </div>
+
+                                <div class="project-section">
+                                    <div class="project-image">
+                                        <img src="images/sae302-photo.png" alt="Application client/serveur SAÉ 3.02" class="zoomable-image">
+                                    </div>
+                                </div>
+
+                                <div class="project-resources project-resources-spaced">
+                                    <a href="https://github.com/TchoupiRay/ProgrammationEvenementiel/tree/SAE3.02/SAE3.02" class="resource-link" target="_blank">SAE 3.02 — Code</a>
+                                    <a href="https://github.com/TchoupiRay/ProgrammationEvenementiel/tree/SAE3.02/Documentation%20SAE3.02" class="resource-link" target="_blank">Documentation SAE 3.02</a>
+                                </div>
+
+                                <div class="project-section competences-collapsible">
+                                    <div class="competences-header" onclick="this.parentElement.classList.toggle('open')">
+                                        <h5>Compétences validées</h5>
+                                        <div class="competences-badges">
+                                            <span class="competence-badge">AC12.01</span>
+                                            <span class="competence-badge">AC12.02</span>
+                                            <span class="competence-badge">AC22.01</span>
+                                            <span class="competence-badge">AC22.03</span>
+                                            <span class="competence-badge">AC22.04</span>
+                                        </div>
+                                        <span class="competences-toggle">▼</span>
+                                    </div>
+                                    <div class="competences-content">
+                                        <div class="competences-list">
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC12.01</span>
+                                                <p>Développer un programme structuré en respectant les spécifications.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC12.02</span>
+                                                <p>Implémenter une communication réseau (sockets TCP/IP).</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC22.01</span>
+                                                <p>Concevoir une interface utilisateur (GUI – ex : Tkinter, JavaFX, Qt…).</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC22.03</span>
+                                                <p>Gérer les erreurs, les refus de connexion, les timeouts.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC22.04</span>
+                                                <p>Implémenter un protocole client/serveur personnalisé (communication, séquence d'échange).</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- SAÉ 3.03 -->
+                        <article id="sae303" class="project-card project-card-expanded sae-accordion">
+                            <div class="project-card-content">
+                                <div class="project-card-header">
+                                    <h4 class="project-card-title">Concevoir un réseau multisites</h4>
+                                    <span class="project-card-code">SAÉ 3.03</span>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Contexte et organisation</h5>
+                                    <p>L'objectif de cette SAE était de concevoir et de déployer une infrastructure réseau virtuelle complète, intégrant un réseau local (LAN), des services applicatifs et une interconnexion étendue (WAN) simulant un environnement opérateur. Réalisé en équipe de trois, le projet exigeait une répartition stricte des rôles : un responsable des services, un spécialiste du réseau externe et un administrateur du réseau local.</p>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Réalisations sur la partie LAN</h5>
+                                    <p>En charge de la conception du réseau local de l'entreprise, j'ai élaboré une architecture respectant les principes de haute disponibilité, d'évolutivité et de segmentation hiérarchique.</p>
+                                    <ul>
+                                        <li><strong>Ingénierie d'adressage :</strong> Planification et déploiement d'un plan d'adressage structuré à partir d'un préfixe privé (10.242.x.0).</li>
+                                        <li><strong>Segmentation et Sécurité :</strong> Mise en place de VLANs pour isoler les flux par secteur d'activité et sécuriser les accès.</li>
+                                        <li><strong>Configuration et Protocoles :</strong> Administration d'équipements Cisco via l'implémentation de protocoles critiques :
+                                            <ul>
+                                                <li><strong>Spanning Tree (STP) :</strong> Prévention des boucles de niveau 2.</li>
+                                                <li><strong>VRRP :</strong> Redondance de la passerelle par défaut pour assurer la continuité de service.</li>
+                                                <li><strong>OSPF :</strong> Routage dynamique pour l'interconnexion réseau.</li>
+                                                <li><strong>DHCP :</strong> Automatisation de l'attribution des adresses IP.</li>
+                                            </ul>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Administration et sécurisation des services systèmes</h5>
+                                    <p><strong>Objectifs et enjeux</strong> — Concevoir, déployer et sécuriser un système d'information résilient et interconnecté. La mission consistait à intégrer des briques technologiques essentielles (Pare-feu, DNS, LDAP, NFS, VPN, IGC) en garantissant les piliers de la sécurité : confidentialité, intégrité, disponibilité et traçabilité.</p>
+                                    <p><strong>Mise en œuvre technique</strong> — Dans un environnement client-serveur sous Linux, j'ai assuré le déploiement et la maintenance de services critiques :</p>
+                                    <ul>
+                                        <li><strong>Authentification centralisée :</strong> Configuration d'un annuaire LDAP interconnecté aux services NFS et DNS pour une gestion unifiée des utilisateurs.</li>
+                                        <li><strong>Durcissement (Hardening) :</strong> Mise en œuvre du chiffrement TLS sur l'ensemble des échanges pour protéger les données en transit.</li>
+                                        <li><strong>Services de stockage et résolution :</strong> Paramétrage et maintenance des partages réseau (NFS) et de la résolution de noms (DNS) en garantissant une haute disponibilité du système.</li>
+                                    </ul>
+                                    <div class="project-image">
+                                        <img src="images/sae303-gns.png" alt="Schéma réseau GNS3 SAÉ 3.03" class="zoomable-image">
+                                    </div>
+                                </div>
+
+                                <div class="project-section competences-collapsible">
+                                    <div class="competences-header"
+                                        onclick="this.parentElement.classList.toggle('open')">
+                                        <h5>Compétences validées</h5>
+                                        <div class="competences-badges">
+                                            <span class="competence-badge">AC21.01</span>
+                                            <span class="competence-badge">AC21.02</span>
+                                            <span class="competence-badge">AC21.03</span>
+                                            <span class="competence-badge">AC21.04</span>
+                                            <span class="competence-badge">AC21.05</span>
+                                            <span class="competence-badge">AC21.06</span>
+                                        </div>
+                                        <span class="competences-toggle">▼</span>
+                                    </div>
+                                    <div class="competences-content">
+                                        <div class="competences-list">
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC21.01</span>
+                                                <p>Configurer et dépanner le routage dynamique dans un réseau — <em>en
+                                                        mettant en place le routage du réseau avec les protocoles
+                                                        Spanning Tree ainsi que le VRRP</em></p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC21.02</span>
+                                                <p>Configurer et expliquer une politique simple de QoS et les fonctions
+                                                    de base de la sécurité d'un réseau — <em>après avoir réalisé le
+                                                        réseau LAN et documenté la solution dans le rapport</em></p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC21.03</span>
+                                                <p>Déployer des postes clients et des solutions virtualisées adaptées à
+                                                    une situation donnée — <em>en configurant les protocoles de
+                                                        sécurisation ainsi que d'adressage IP</em></p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC21.04</span>
+                                                <p>Déployer des services réseaux avancés — <em>en mettant en place DHCP,
+                                                        OSPF et VRRP</em></p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC21.05</span>
+                                                <p>Identifier les réseaux opérateurs et l'architecture d'Internet —
+                                                    <em>en travaillant avec les personnes ayant configuré la partie
+                                                        opérateur</em>
+                                                </p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC21.06</span>
+                                                <p>Travailler en équipe pour développer ses compétences professionnelles
+                                                    — <em>collaboration avec les deux autres membres du groupe</em></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </article>
+
+                        <!-- SAÉ 3.Cyber.04 -->
+                        <article id="sae3cyber04" class="project-card project-card-expanded sae-accordion">
+                            <div class="project-card-content">
+                                <div class="project-card-header">
+                                    <h4 class="project-card-title">Découvrir le pentesting</h4>
+                                    <span class="project-card-code">SAÉ 3.Cyber.04</span>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>BUT</h5>
+                                    <p>Le but de cette SAE est de mettre en pratique des compétences en cybersécurité offensive et défensive à travers la résolution de challenges sur la plateforme RootMe. Ces épreuves permettent d'explorer de manière concrète les failles, vulnérabilités, et techniques utilisées dans des contextes réels d'attaque ou d'audit de sécurité.</p>
+                                    <p>Cette SAE vise à renforcer la compréhension des mécanismes de sécurité informatique tout en développant une rigueur méthodologique en analyse, exploitation et résolution de problèmes complexes.</p>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Objectif</h5>
+                                    <ul>
+                                        <li>Identifier et exploiter des vulnérabilités web (XSS, CSRF, injections, obfuscation, authentification faible…).</li>
+                                        <li>Développer des outils réseau et comprendre les protocoles TCP/IP, DNS, FTP, Telnet, LDAP, etc.</li>
+                                        <li>Analyser des systèmes à travers des épreuves Forensic (analyse de logs, fichiers suspects, systèmes infectés...).</li>
+                                        <li>Appliquer des techniques de cryptanalyse sur divers types de chiffrement, d'encodage ou de hachage.</li>
+                                        <li>Automatiser et programmer des solutions à des problèmes de sécurité (ex : solveurs, déchiffreurs, reverse engineering).</li>
+                                        <li>Maîtriser les concepts de sécurité côté client et serveur, incluant la configuration, les entêtes HTTP, les erreurs de logique applicative...</li>
+                                        <li>S'autoformer efficacement sur une large variété de domaines de la cybersécurité, avec une approche par la pratique.</li>
+                                    </ul>
+                                    <div class="project-image">
+                                        <img src="images/sae304-rootme.png" alt="Plateforme RootMe" class="zoomable-image">
+                                    </div>
+                                </div>
+
+                                <div class="project-section competences-collapsible">
+                                    <div class="competences-header"
+                                        onclick="this.parentElement.classList.toggle('open')">
+                                        <h5>Compétences validées</h5>
+                                        <div class="competences-badges">
+                                            <span class="competence-badge">AC24.01</span>
+                                            <span class="competence-badge">AC24.05</span>
+                                            <span class="competence-badge">AC25.02</span>
+                                        </div>
+                                        <span class="competences-toggle">▼</span>
+                                    </div>
+                                    <div class="competences-content">
+                                        <div class="competences-list">
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC24.01</span>
+                                                <p><em>Connaître et utiliser les bonnes pratiques de cybersécurité</em>
+                                                    — en découvrant les failles existantes et les retours permettant d'y
+                                                    remédier.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC24.05</span>
+                                                <p><em>Connaître les différents types d'attaque</em> — avec
+                                                    l'utilisation de BurpSuite, NMAP et Hashcat.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC25.02</span>
+                                                <p><em>Prendre en main des outils de test de pénétration
+                                                        réseau/système</em>
+                                                    — grâce à l'utilisation de BurpSuite, Hashcat, Wireshark, NMAP et
+                                                    John the Ripper pour résoudre les CTF.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- SAÉ 4.01 -->
+                        <article id="sae401" class="project-card project-card-expanded sae-accordion">
+                            <div class="project-card-content">
+                                <div class="project-card-header">
+                                    <h4 class="project-card-title">Sécuriser un système d'information</h4>
+                                    <span class="project-card-code">SAÉ 4.01</span>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Contexte du projet</h5>
+                                    <p>Réalisée en binôme, cette SAE visait à concevoir un réseau d'entreprise virtuel sécurisé intégrant des services critiques. Le projet reposait sur l'interconnexion de plusieurs briques technologiques : un pare-feu pour le filtrage, un tunnel VPN pour l'accès distant, ainsi que des services d'annuaire (LDAP) et d'infrastructure (DNS, DHCP).</p>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Réalisations techniques et administration du pare-feu</h5>
+                                    <p>Dans le cadre de cette collaboration, j'ai pris en charge l'intégralité de la configuration réseau et de la sécurité périmétrique via la solution pfSense :</p>
+                                    <ul>
+                                        <li><strong>Gestion des accès et durcissement :</strong> Sécurisation de l'interface d'administration par la modification des identifiants par défaut et le renforcement des politiques d'accès.</li>
+                                        <li><strong>Services d'infrastructure :</strong> Déploiement et configuration d'un serveur DHCP centralisé pour la distribution dynamique des adresses au sein du réseau local.</li>
+                                        <li><strong>Connectivité sécurisée (VPN) :</strong> Mise en place d'un tunnel VPN directement sur pfSense pour permettre des communications chiffrées.</li>
+                                        <li><strong>Politique de filtrage :</strong> Élaboration et application de règles de pare-feu (ACLs), allant du filtrage de base au paramétrage avancé spécifique aux flux VPN, afin de garantir l'étanchéité des différentes zones du réseau.</li>
+                                    </ul>
+                                </div>
+
+                                <div class="project-section">
+                                    <div class="pdf-container">
+                                        <h6>Présentation</h6>
+                                        <iframe src="fichiers/sae401.pdf" class="pdf-viewer" title="Présentation SAÉ 4.01"></iframe>
+                                    </div>
+                                </div>
+
+                                <div class="project-section competences-collapsible">
+                                    <div class="competences-header"
+                                        onclick="this.parentElement.classList.toggle('open')">
+                                        <h5>Compétences validées</h5>
+                                        <div class="competences-badges">
+                                            <span class="competence-badge">AC24.02</span>
+                                            <span class="competence-badge">AC24.03</span>
+                                            <span class="competence-badge">AC24.04</span>
+                                            <span class="competence-badge">AC24.06</span>
+                                        </div>
+                                        <span class="competences-toggle">▼</span>
+                                    </div>
+                                    <div class="competences-content">
+                                        <div class="competences-list">
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC24.02</span>
+                                                <p><em>Mettre en œuvre les outils de sécurisation d'une
+                                                        infrastructure</em> — avec les règles de pare-feu et la gestion
+                                                    sécurisée via LDAPs.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC24.03</span>
+                                                <p><em>Sécuriser les services</em> — configuration sécurisée de tous les
+                                                    services déployés.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC24.04</span>
+                                                <p><em>Choisir les outils cryptographiques adaptés</em> — mise en place
+                                                    de certificats et du VPN.</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC24.06</span>
+                                                <p><em>Comprendre des documents techniques en anglais</em> — lecture de
+                                                    documentation pour LDAP et services inconnus.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- ALTERNANCE -->
+                <div id="alternance" class="competence-group alternance-highlight">
+                    <div class="competence-header">
+                        <div class="competence-title">
+                            <h3>Alternance — Expérience Professionnelle</h3>
+                            <p>Missions réalisées en entreprise durant l'alternance</p>
+                        </div>
+                    </div>
+                    <div class="projects-grid">
+                        <!-- Mission Surveiller -->
+                        <article id="mission-surveiller" class="project-card project-card-expanded sae-accordion">
+                            <div class="project-card-content">
+                                <div class="project-card-header">
+                                    <h4 class="project-card-title">Mise en place d'un Monitoring Centralisé (The Dude)</h4>
+                                    <span class="project-card-code">Compétence Surveiller</span>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Objectif</h5>
+                                    <p>Déployer une solution de supervision en temps réel pour garantir la haute disponibilité des infrastructures critiques du site (Usine et Siège).</p>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Architecture Technique</h5>
+                                    <ul>
+                                        <li><strong>Outil déployé :</strong> MikroTik The Dude.</li>
+                                        <li><strong>Protocole utilisé :</strong> SNMP (Simple Network Management Protocol) pour la remontée d'états et ICMP (Ping) pour la latence.</li>
+                                        <li><strong>Périmètre supervisé :</strong>
+                                            <ul>
+                                                <li><em>Réseau :</em> Firewalls (Cluster HA), Switchs de cœur et de distribution, Bornes Wi-Fi (AP).</li>
+                                                <li><em>Serveurs & Stockage :</em> Serveurs ESXi, NAS, contrôleurs de domaine (DC).</li>
+                                                <li><em>Services Critiques :</em> Connexions Internet, Tunnels VPN Barracuda, Badgeuses Chronotime.</li>
+                                                <li><em>Périphériques :</em> Imprimantes, Box Fuel, écrans de monitoring.</li>
+                                            </ul>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Logique de Supervision & Gestion des États</h5>
+                                    <p>J'ai configuré un code couleur intuitif pour permettre une réactivité immédiate de l'équipe IT :</p>
+                                    <ul>
+                                        <li><strong>Vert (OK) :</strong> L'équipement répond parfaitement aux requêtes SNMP/Ping. La liaison est stable.</li>
+                                        <li><strong>Rouge (Down) :</strong> Rupture de communication. Alerte critique nécessitant une intervention immédiate.</li>
+                                        <li><strong>Orange (Acquitté) :</strong> Incident identifié et pris en compte par l'équipe. L'état reste en suspens jusqu'à résolution, évitant ainsi les doublons d'alertes.</li>
+                                    </ul>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Valeur Ajoutée pour l'Entreprise</h5>
+                                    <ul>
+                                        <li><strong>Réduction du MTTR (Temps moyen de réparation) :</strong> Identification visuelle de la source d'une panne avant même le signalement par les utilisateurs.</li>
+                                        <li><strong>Anticipation :</strong> Surveillance de la charge des liens (VPN, Internet) pour prévenir les saturations.</li>
+                                        <li><strong>Reporting :</strong> Historisation des déconnexions pour analyser la fiabilité des équipements et des prestataires (FAI).</li>
+                                    </ul>
+                                    <figure class="project-figure">
+                                        <img src="images/TheDude.png" alt="Interface MikroTik The Dude - Monitoring" class="zoomable-image">
+                                    </figure>
+                                </div>
+
+                                <div class="project-section competences-collapsible">
+                                    <div class="competences-header"
+                                        onclick="this.parentElement.classList.toggle('open')">
+                                        <h5>Situations professionnelles validées</h5>
+                                        <span class="competences-toggle">▼</span>
+                                    </div>
+                                    <div class="competences-content">
+                                        <div class="competences-list">
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC35.01</span>
+                                                <p><em>Surveillance SI</em></p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC35.03</span>
+                                                <p><em>Réponse à incident</em></p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC35.04</span>
+                                                <p><em>Administration et surveillance</em></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Mission Programmer -->
+                        <article id="mission-programmer" class="project-card project-card-expanded sae-accordion">
+                            <div class="project-card-content">
+                                <div class="project-card-header">
+                                    <h4 class="project-card-title">Mise en place d'un Intranet (Easy Internet)</h4>
+                                    <span class="project-card-code">Compétence Programmer</span>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Présentation du projet</h5>
+                                    <p>Suite au rachat de Terreal par Wienerberger, l'objectif était d'intégrer l'ensemble de l'infrastructure de Terreal (1100 utilisateurs, 21 sites, parc machines et impression) au sein du portail existant Easy Internet. Ma mission a consisté à concevoir l'évolution de cette plateforme pour absorber ce nouveau volume de données tout en intégrant des fonctionnalités avancées issues de la "Toolbox Terreal".</p>
+                                </div>
+
+                                <div class="project-section">
+                                    <h5>Réalisations techniques</h5>
+
+                                    <h5>1. Module « Identité » (Outil Diagnostic Helpdesk)</h5>
+                                    <p>Intégration d'un module de récupération d'informations système pour faciliter les interventions du support informatique.</p>
+                                    <ul>
+                                        <li><strong>Fonctionnalité :</strong> Affichage en temps réel des données machine (Nom d'utilisateur, S/N, Modèle, Version Windows, RAM/Stockage, IP, Statut du dernier démarrage).</li>
+                                        <li><strong>Contrainte résolue :</strong> Accessibilité des données même en mode hors-connexion pour permettre aux techniciens IT d'intervenir sans accès réseau.</li>
+                                    </ul>
+
+                                    <h5>2. Système d'Impression et Téléphonie Nouvelle Génération</h5>
+                                    <p>Optimisation de la gestion du parc de périphériques (Imprimantes et Téléphones).</p>
+                                    <ul>
+                                        <li><strong>Carte Interactive :</strong> Développement d'une carte de France vectorielle (SVG) avec système de zoom par région pour une navigation fluide sur les 21 sites.</li>
+                                        <li><strong>Légende Dynamique :</strong> Utilisation d'acronymes pour simplifier l'interface graphique.</li>
+                                        <li><strong>Aide visuelle à l'installation :</strong> Ajout de photos des modèles d'imprimantes et option "Définir par défaut" intégrée directement au processus d'installation des drivers.</li>
+                                    </ul>
+                                    <div class="project-image">
+                                        <img src="images/ea.jpg" alt="Portail Easy Internet - Aide visuelle à l'installation" class="zoomable-image">
+                                    </div>
+                                </div>
+
+                                <div class="project-section competences-collapsible">
+                                    <div class="competences-header"
+                                        onclick="this.parentElement.classList.toggle('open')">
+                                        <h5>Compétences validées</h5>
+                                        <div class="competences-badges">
+                                            <span class="competence-badge">AC13.04</span>
+                                            <span class="competence-badge">AC13.06</span>
+                                            <span class="competence-badge">AC33.01</span>
+                                            <span class="competence-badge">AC33.02</span>
+                                        </div>
+                                        <span class="competences-toggle">▼</span>
+                                    </div>
+                                    <div class="competences-content">
+                                        <div class="competences-list">
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC13.04</span>
+                                                <p>Architecture site Web</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC13.06</span>
+                                                <p>Travail collaboratif</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC33.01</span>
+                                                <p>Cahier des charges</p>
+                                            </div>
+                                            <div class="competence-item">
+                                                <span class="competence-badge">AC33.02</span>
+                                                <p>Environnement collaboratif</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- RACCOURCIS ANNÉES -->
+    <nav class="year-shortcuts">
+        <div class="container">
+            <p class="year-shortcuts-label">Accès rapide :</p>
+            <div class="year-shortcuts-links">
+                <a href="but1.html" class="year-shortcut">BUT 1</a>
+                <a href="but2.html" class="year-shortcut active">BUT 2</a>
+                <a href="but3.html" class="year-shortcut">BUT 3</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 — Portfolio BUT R&T Cybersécurité</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+
+<!-- Mirrored from fritschymatheo.github.io/Portfolio/but2.html by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 07 Feb 2026 20:32:43 GMT -->
+</html>

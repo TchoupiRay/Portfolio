@@ -1,0 +1,162 @@
+import argparse
+from scapy.all import *
+import os
+from datetime import datetime
+
+def decouverte_active(adresse_ip):
+    print(f"Analyse de l'hôte : {adresse_ip}")
+    
+    # Création du paquet ICMP (ping)
+    paquet_icmp = IP(dst=adresse_ip) / ICMP()
+
+    # Envoi du paquet et réception de la réponse
+    reponse = sr1(paquet_icmp, timeout=5, verbose=True)
+
+    if reponse:
+        print(f"L'hôte {adresse_ip} est joignable.")
+        print(reponse)
+    else:
+        print(f"Aucune réponse de {adresse_ip} (Adresse invalide ?)")
+
+def tester_hotes_reseau(adress_res):
+    print(f"Analyse du réseau : {adress_res}")
+    hote_joinable = []
+
+    # Sépare l'adresse du masque
+    reseau_entier = adress_res.split("/")
+    print(determiner_classe_ip(reseau_entier[0]))
+
+    if determiner_classe_ip(reseau_entier[0])[0] == "Classe A":
+        if determiner_classe_ip(reseau_entier[0])[1][1] == 0 and determiner_classe_ip(reseau_entier[0])[1][2] == 0 and determiner_classe_ip(reseau_entier[0])[1][3] == 0:
+            print(determiner_classe_ip(reseau_entier[0]))
+            for i in range(255):
+                for j in range(255):
+                    for k in range(1, 255):
+                        paquet_icmp = IP(dst=f"{determiner_classe_ip(reseau_entier[0])[1][0]}.{i}.{j}.{k}") / ICMP()
+                        reponse = sr(paquet_icmp, timeout=5, verbose=False)
+                        if reponse:
+                            hote_joinable.append(f"{determiner_classe_ip(reseau_entier[0])[1][0]}.{i}.{j}.{k}")
+        else:
+            return "Erreur adresse réseau non valide"
+        print(hote_joinable)
+
+    elif determiner_classe_ip(reseau_entier[0])[0] == "Classe B":
+        if determiner_classe_ip(reseau_entier[0])[1][2] == 0 and determiner_classe_ip(reseau_entier[0])[1][3] == 0:
+            print(determiner_classe_ip(reseau_entier[0]))
+            for i in range(255):
+                for k in range(1, 255):
+                    paquet_icmp = IP(dst=f"{determiner_classe_ip(reseau_entier[0])[1][0]}.{determiner_classe_ip(reseau_entier[0])[1][1]}.{i}.{k}") / ICMP()
+                    reponse = sr(paquet_icmp, timeout=5, verbose=False)
+                    if reponse:
+                        hote_joinable.append(f"{determiner_classe_ip(reseau_entier[0])[1][0]}.{determiner_classe_ip(reseau_entier[0])[1][1]}.{i}.{k}")
+        else:
+            return "Erreur adresse réseau non valide"
+        print(hote_joinable)
+    elif determiner_classe_ip(reseau_entier[0])[0] == "Classe C":
+        if determiner_classe_ip(reseau_entier[0])[1][3] == 0:
+            print(determiner_classe_ip(reseau_entier[0]))
+            for k in range(1, 255):
+                paquet_icmp = IP(dst=f"{determiner_classe_ip(reseau_entier[0])[1][0]}.{determiner_classe_ip(reseau_entier[0])[1][1]}.{determiner_classe_ip(reseau_entier[0])[1][2]}.{k}") / ICMP()
+                reponse = sr(paquet_icmp, timeout=5, verbose=False)
+                if reponse:
+                    hote_joinable.append(f"{determiner_classe_ip(reseau_entier[0])[1][0]}.{k}")
+        else:
+            return "Erreur adresse réseau non valide"
+        print(hote_joinable)
+    elif determiner_classe_ip(reseau_entier[0]) == "Classe D (multicast)":
+        print(determiner_classe_ip(reseau_entier[0]))
+    elif determiner_classe_ip(reseau_entier[0]) == "Classe E (réservée)":
+        print(determiner_classe_ip(reseau_entier[0]))
+
+def determiner_classe_ip(adresse_ip):
+    # Conversion de l'adresse IP en une liste d'entiers
+    parties_ip = list(map(int, adresse_ip.split('.')))
+
+    # Vérification de la classe de l'adresse IP
+    if 0 <= parties_ip[0] <= 126:
+        return ["Classe A", parties_ip]
+    elif 128 <= parties_ip[0] <= 191:
+        return ["Classe B", parties_ip]
+    elif 192 <= parties_ip[0] <= 223:
+        return ["Classe C", parties_ip]
+    elif 224 <= parties_ip[0] <= 239:
+        return "Classe D (multicast)"
+    elif 240 <= parties_ip[0] <= 255:
+        return "Classe E (réservée)"
+    else:
+        return "Adresse IP invalide"
+
+def decouverte_passif(adresse_ip):
+    def process_arp_packet(packet):
+        if ARP in packet and packet[ARP].op == 2 and packet[ARP].psrc == adresse_ip:
+            return f"L'adresse IP {adresse_ip} est active"
+            exit()
+    print(f"2coute de trafic en l'attente de la requete ARP de {adresse_ip}")
+    sniff(prn=process_arp_packet, store=0)
+
+def sortie_txt(adresse_ip):
+    print(f"Analyse de l'hôte : {adresse_ip}")
+
+    folder_name = "tmp"
+    file_name = "resultat.txt"
+    if not os.path.exists(folder_name):
+        os.makedirs(folder_name)
+
+    file_path = os.path.join(folder_name, file_name)
+    # Création du paquet ICMP (ping)
+    paquet_icmp = IP(dst=adresse_ip) / ICMP()
+
+    # Envoi du paquet et réception de la réponse
+    reponse = sr1(paquet_icmp, timeout=5, verbose=True)
+
+    if reponse:
+        print(f"L'hôte {adresse_ip} est joignable.")
+        if not os.path.exists(file_path):
+            with open(file_path, 'w') as file:
+                current_datetime = datetime.now()
+                file.write(str(current_datetime))
+                file.write(f"\nL'hôte {adresse_ip} est joignable")
+        else:
+            with open(file_path, 'w') as file:
+                current_datetime = datetime.now()
+                file.write(str(current_datetime))
+                file.write(f"\nL'hôte {adresse_ip} est joinable")
+    else:
+        print(f"Aucune réponse de {adresse_ip} (Adresse invalide ?)")
+        if not os.path.exists(file_path):
+            with open(file_path, 'w') as file:
+                current_datetime = datetime.now()
+                file.write(str(current_datetime))
+                file.write(f"Aucune réponse de {adresse_ip} (Adresse invalide ?)")
+        else:
+            with open(file_path, 'w') as file:
+                current_datetime = datetime.now()
+                file.write(str(current_datetime))
+                file.write(f"Aucune réponse de {adresse_ip} (Adresse invalide ?)")
+
+
+def principal():
+    # Configuration de l'analyseur d'arguments
+    analyseur_arguments = argparse.ArgumentParser(description="Découverte des hôtes sur un réseau IP.")
+    analyseur_arguments.add_argument("-a", "--actif", metavar="ADRESSE_IP", help="Effectuer une découverte active sur l'hôte spécifié.")
+    analyseur_arguments.add_argument("-t", "--tester", metavar="ADRESSE_RES+MASQUE", help="Tester la présence de l'ensemble des hôtes d'un réseau. Ex : 192.128.1.0/24")
+    analyseur_arguments.add_argument("-p", "--passif", metavar="ADRESSE_IP", help="Effectuer une découverte passif sur l'hôte spécifié")
+    analyseur_arguments.add_argument("-x", "--exporter", metavar="ADRESSE_IP", help="Effectuer une découverte passif sur l'hôte spécifié")
+
+    # Analyse des arguments de la ligne de commande
+    arguments = analyseur_arguments.parse_args()
+
+    # Si l'option -a est fournie, effectuer une découverte active
+    if arguments.actif:
+        decouverte_active(arguments.actif)
+    elif arguments.tester:
+        tester_hotes_reseau(arguments.tester)
+    elif arguments.passif:
+        decouverte_passif(arguments.passif)
+    elif arguments.exporter:
+        sortie_txt(arguments.exporter)
+    else:
+        print("Aucune option spécifiée. Utilisez -h ou --help pour voir les différents arguments.")
+
+if __name__ == "__main__":
+    principal()
